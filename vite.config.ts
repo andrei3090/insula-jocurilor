@@ -37,8 +37,8 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         // the parent app and the café puzzle have their own pages; never answer their navigations with the child app
-        navigateFallbackDenylist: [/\/parinti\//, /\/puzzle\//],
-        globIgnores: ['puzzle/**'],
+        navigateFallbackDenylist: [/\/parinti\//, /\/puzzle\//, /\/la-multi-ani\//],
+        globIgnores: ['puzzle/**', 'la-multi-ani/**'],
       },
     }),
   ],
